@@ -1,4 +1,6 @@
 ![make.fun](https://make.fun/badge/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e.svg)
+![rank](https://make.fun/badge/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e/zi088627-star/makefun-new-year-reply/rank.svg)
+![reward](https://make.fun/badge/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e/zi088627-star/makefun-new-year-reply/reward.svg)
 
 # New Year Reply
 
